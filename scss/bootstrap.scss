@@ -1,0 +1,7 @@
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+$h1text : red;
+
+h1{
+    background-color: $h1text;
+}
